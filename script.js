@@ -10,7 +10,7 @@ function convertToRoman(num) {
     };
 
   //your code here
-	var result = 0;
+	var result = "";
 	for(var i=0; i<obj.length; i++){
 		while (num >= obj[i][1]) {
 			result = result + obj[i][0];
