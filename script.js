@@ -11,7 +11,7 @@ function convertToRoman(num) {
 
   //your code here
 	var result = "";
-	for(var i=0; i<obj.length; i++){
+	for(var i=0; i<Object.keys(obj).length; i++){
 		while (num >= obj[i][1]) {
 			result = result + obj[i][0];
 			num -= obj[i][1]
